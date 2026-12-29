@@ -1,0 +1,8 @@
+{
+  "name": "workradar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A daily briefing for engineering managers, merged from Slack, Jira, GitHub and email.",
+  "scripts": { "test": "node --test tests/engine.test.js", "start": "npx serve ." },
+  "engines": { "node": ">=20" }
+}
